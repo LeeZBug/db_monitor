@@ -1,0 +1,16 @@
+databases:
+  mysql1:
+    type: mysql
+    host: 1.1.1.1
+    port: 3306
+    username: zabbix
+    password: password
+    role: slave
+  oracle1:
+    type: oracle
+    host: 2.2.2.2
+    port: 1521
+    username: zabbix
+    password: password
+    sid: orcl
+    role: master
